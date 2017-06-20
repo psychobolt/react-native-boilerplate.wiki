@@ -1,7 +1,14 @@
 This page provides a list of useful documentation for using this framework
 
+## Code Base
+
 - [React Native v0.42](http://facebook.github.io/react-native/releases/0.42/docs/getting-started.html)
 - [NativeBase](https://docs.nativebase.io/)
+
+## Continuous Integration
+
+- [Travis CI](https://docs.travis-ci.com/user/languages/javascript-with-nodejs)
+- [Circle CI](https://circleci.com/docs/1.0/language-nodejs/)
 
 ## API Doc Standards
 
