@@ -6,6 +6,7 @@ This page provides a list of useful documentation for using this framework
 - [NativeBase](https://docs.nativebase.io/)
 - [Redux](http://redux.js.org/)
 - [redux-observable](https://redux-observable.js.org/)
+- [React Intl](https://github.com/yahoo/react-intl/wiki)
 
 ## Continuous Integration
 
