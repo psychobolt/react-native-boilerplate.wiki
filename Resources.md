@@ -4,6 +4,12 @@ This page provides a list of useful guides and documentation for React Native de
 
 - [JavaScript reference from MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference)
 - [Learn ES2015 from Babel](https://babeljs.io/learn-es2015/)
+- [Immutable JS](https://facebook.github.io/immutable-js/docs/#/)
+
+## Redux
+
+- [Redux](http://redux.js.org/)
+- [redux-observable](https://redux-observable.js.org/)
 
 ## Environment Tools
 
@@ -11,15 +17,12 @@ This page provides a list of useful guides and documentation for React Native de
 - [Flow for VSCode](https://github.com/flowtype/flow-for-vscode)
 - [React Native for VSCode](https://github.com/Microsoft/vscode-react-native)
 
-## Helpful Framework Docs
+## React
 
 - [React](https://facebook.github.io/react/docs/hello-world.html)
 - [React Native v0.42](http://facebook.github.io/react-native/releases/0.42/docs/getting-started.html)
 - [NativeBase](https://docs.nativebase.io/)
-- [Redux](http://redux.js.org/)
-- [redux-observable](https://redux-observable.js.org/)
 - [React Intl](https://github.com/yahoo/react-intl/wiki)
-- [Immutable JS](https://facebook.github.io/immutable-js/docs/#/)
 
 ## Continuous Integration
 
