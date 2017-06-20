@@ -12,6 +12,7 @@ This page provides a list of useful documentation for using this framework
 - [Redux](http://redux.js.org/)
 - [redux-observable](https://redux-observable.js.org/)
 - [React Intl](https://github.com/yahoo/react-intl/wiki)
+- [Immutable JS](https://facebook.github.io/immutable-js/docs/#/)
 
 ## Continuous Integration
 
