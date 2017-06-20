@@ -1,12 +1,13 @@
-This page provides a list of useful documentation for using this framework
+This page provides a list of useful guides and documentation for React Native development. It is recommended to be familiar the the languages and tools.
 
 ## JavaScript
 
 - [JavaScript reference from MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference)
 - [Learn ES2015 from Babel](https://babeljs.io/learn-es2015/)
 
-## Frameworks
+## Helpful Framework Docs
 
+- [React](https://facebook.github.io/react/docs/hello-world.html)
 - [React Native v0.42](http://facebook.github.io/react-native/releases/0.42/docs/getting-started.html)
 - [NativeBase](https://docs.nativebase.io/)
 - [Redux](http://redux.js.org/)
