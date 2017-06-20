@@ -5,6 +5,12 @@ This page provides a list of useful guides and documentation for React Native de
 - [JavaScript reference from MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference)
 - [Learn ES2015 from Babel](https://babeljs.io/learn-es2015/)
 
+## Environment Tools
+
+- [NPM](https://docs.npmjs.com/)
+- [Flow for VSCode](https://github.com/flowtype/flow-for-vscode)
+- [React Native for VSCode](https://github.com/Microsoft/vscode-react-native)
+
 ## Helpful Framework Docs
 
 - [React](https://facebook.github.io/react/docs/hello-world.html)
