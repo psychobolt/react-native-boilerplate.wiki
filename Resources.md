@@ -23,6 +23,7 @@ This page provides a list of useful guides and documentation for React Native de
 - [NPM](https://docs.npmjs.com/)
 - [Flow for VSCode](https://github.com/flowtype/flow-for-vscode)
 - [React Native for VSCode](https://github.com/Microsoft/vscode-react-native)
+- [Redux Devtools for VSCode](https://github.com/zalmoxisus/redux-devtools-extension)
 
 ## Continuous Integration
 
