@@ -34,3 +34,6 @@ This page provides a list of useful guides and documentation for React Native de
 
 - [JS Doc guide](http://usejsdoc.org/)
 - [ES Doc Tags](https://esdoc.org/manual/usage/tags.html)
+
+## Documentation
+- [Markdown guide](https://guides.github.com/features/mastering-markdown/)
